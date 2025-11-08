@@ -1,0 +1,465 @@
+DataNotaFiscal,Fabricante,Estado,ValorVenda,CustoEntrega,CustoMaoDeObra,NomeCliente,Modelo,Cor,Ano
+12/4/2018,Aston Martin,São Paulo,97750,1475,570,Cut'n'Shut,Rapide,Preto,2017
+12/4/2018,Aston Martin,Rio de Janeiro,97750,1400,570,BritWheels,DB9,Preto,2017
+12/4/2016,Aston Martin,São Paulo,95000,1500,570,Bright Orange,Rapide,Preto,2015
+11/4/2018,Aston Martin,Minas Gerais,71250,1475,750,Les Arnaqueurs,DB4,Azul,2017
+11/4/2018,Aston Martin,Rio de Janeiro,71250,1400,750,Tweedy Wheels,DB9,Azul,2017
+11/4/2018,Aston Martin,São Paulo,97750,1475,,Wheels'R'Us,Vantage,Prata,2017
+11/4/2018,Aston Martin,Rio de Janeiro,97750,1400,750,Sporty Types Corp,DB9,Prata,2017
+11/4/2018,Aston Martin,Rio de Janeiro,97750,1400,750,Sporty Types Corp,DB9,Prata,2017
+9/4/2016,Aston Martin,São Paulo,68500,1000,750,Aldo Motors,DB4,Azul,2015
+11/4/2016,Aston Martin,Minas Gerais,95000,1500,750,Les Arnaqueurs,Vantage,Prata,2015
+5/4/2018,Rolls Royce,São Paulo,105250,975,550,Cut'n'Shut,Camargue,Verde,2017
+6/2/2019,Bentley,Rio de Janeiro,42250,475,750,Rocky Riding,Turbo R,Vermelho,2018
+7/2/2019,Bentley,São Paulo,42250,475,486,Aldo Motors,Continental,Vermelho,2018
+10/2/2019,Bentley,São Paulo,42250,425,486,Wheels'R'Us,Continental,Verde,2018
+5/2/2019,Jaguar,São Paulo,42250,25,250,Luxury Rentals,XK,Vermelho,2018
+10/2/2019,Jaguar,São Paulo,42250,25,250,Honest John,XK,Prata,2018
+5/4/2018,Rolls Royce,Rio de Janeiro,105250,900,550,BritWheels,Camargue,Verde,2017
+6/2/2019,Bentley,Rio de Janeiro,42250,400,750,Buckingham Palace Car Services,Continental,Vermelho,2018
+7/2/2019,Bentley,Rio de Janeiro,42250,400,486,Ambassador Cars,Continental,Vermelho,2018
+10/2/2019,Bentley,Rio de Janeiro,42250,350,486,Sporty Types Corp,Continental,Verde,2018
+5/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,BritWheels,XK,Vermelho,2018
+10/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,Embassy Motors,XK,Prata,2018
+9/2/2019,Bentley,Minas Gerais,44000,425,486,,Continental,Púrpura,2018
+6/2/2019,Jaguar,São Paulo,44000,25,250,Premium Motor Vehicles,XK,Prata,2018
+12/2/2019,Jaguar,São Paulo,44000,25,250,Cut'n'Shut,XK,Azul,2018
+1/2/2019,Jaguar,São Paulo,44000,25,250,Wheels'R'Us,XK,Azul,2018
+9/2/2019,Bentley,Rio de Janeiro,44000,350,486,Tweedy Wheels,Continental,Púrpura,2018
+6/2/2019,Jaguar,Rio de Janeiro,44000,-50,250,BritWheels,XK,Prata,2018
+12/2/2019,Jaguar,Rio de Janeiro,44000,-50,250,BritWheels,XK,Azul,2018
+1/2/2019,Jaguar,Rio de Janeiro,44000,-50,250,Sporty Types Corp,XK,Azul,2018
+5/4/2016,Rolls Royce,São Paulo,102500,1000,550,Cut'n'Shut,Camargue,Verde,2015
+5/2/2017,Bentley,São Paulo,39500,775,750,Crippen & Co,Turbo R,Vermelho,2016
+6/2/2017,Bentley,Rio de Janeiro,39500,500,486,Rocky Riding,Continental,Vermelho,2016
+9/2/2017,Bentley,Minas Gerais,39500,450,486,Les Arnaqueurs,Continental,Verde,2016
+4/2/2017,Jaguar,São Paulo,39500,50,250,Smooth Riders,XK,Azul,2016
+9/2/2017,Jaguar,São Paulo,39500,50,250,Honest John,XK,Prata,2016
+8/2/2017,Bentley,São Paulo,41250,775,486,Honest John,Continental,Púrpura,2016
+5/2/2017,Jaguar,São Paulo,41250,50,250,Luxury Rentals,XK,Prata,2016
+11/2/2017,Jaguar,São Paulo,41250,50,250,Bright Orange,XK,Azul,2016
+12/2/2017,Jaguar,São Paulo,41250,50,250,Cut'n'Shut,XK,Azul,2016
+12/1/2018,Bentley,São Paulo,46750,425,987,Honest John,Continental,Prata,2017
+1/2/2019,Bentley,São Paulo,46750,425,987,Bright Orange,Continental,Azul,2018
+11/2/2019,Bentley,São Paulo,46750,425,486,Honest John,Continental,Preto,2018
+12/1/2018,Bentley,Rio de Janeiro,46750,350,987,Embassy Motors,Continental,Prata,2017
+1/2/2019,Bentley,Rio de Janeiro,46750,350,987,Style ‘N Ride,Continental,Azul,2018
+11/2/2019,Bentley,Rio de Janeiro,46750,350,486,Embassy Motors,Continental,Preto,2018
+11/1/2016,Bentley,São Paulo,44000,450,987,Aldo Motors,Continental,Prata,2015
+12/1/2016,Bentley,São Paulo,44000,450,987,Honest John,Continental,Azul,2015
+10/2/2017,Bentley,São Paulo,44000,450,486,Wheels'R'Us,Continental,Preto,2016
+1/1/2018,Aston Martin,Rio de Janeiro,112750,425,752,Rocky Riding,Vanquish,Vermelho,2017
+1/1/2018,Aston Martin,Rio de Janeiro,112750,350,752,Ambassador Cars,DB9,Vermelho,2017
+12/2/2017,Aston Martin,São Paulo,110000,1750,752,Cut'n'Shut,Vanquish,Vermelho,2016
+2/2/2019,Jaguar,Bahia,32500,25,486,Karz,XK,Vermelho,2018
+5/2/2019,TVR,Espírito Santo,32500,25,325,Voitures Diplomatiques S.A.,Cerbera,Prata,2018
+7/2/2019,TVR,São Paulo,32500,25,325,Honest John,Tuscan,Azul,2018
+9/2/2019,TVR,São Paulo,32500,25,325,Wheels'R'Us,Cerbera,Prata,2018
+12/2/2019,Jaguar,São Paulo,32500,25,325,Bright Orange,XK,Azul,2018
+2/2/2019,Jaguar,Rio de Janeiro,32500,-50,486,Classy Car Sales,XK,Vermelho,2018
+5/2/2019,TVR,Rio de Janeiro,32500,-50,325,British Luxury Automobile Corp,Tuscan,Prata,2018
+7/2/2019,TVR,Rio de Janeiro,32500,-50,325,Embassy Motors,Tuscan,Azul,2018
+9/2/2019,TVR,Rio de Janeiro,32500,-50,325,Sporty Types Corp,Tuscan,Prata,2018
+12/2/2019,Jaguar,Rio de Janeiro,32500,-50,325,Style ‘N Ride,XK,Azul,2018
+1/2/2017,Jaguar,Paraná,29750,50,486,Costa Del Speed,XK,Vermelho,2016
+4/2/2017,TVR,Bahia,29750,50,325,Karz,Cerbera,Prata,2016
+6/2/2017,TVR,Rio de Janeiro,29750,50,,Rocky Riding,Tuscan,Azul,2016
+8/2/2017,TVR,Minas Gerais,29750,50,325,Les Arnaqueurs,Cerbera,Prata,2016
+11/2/2017,Jaguar,São Paulo,29750,50,325,Wheels'R'Us,XK,Azul,2016
+9/4/2018,Aston Martin,São Paulo,77750,975,750,Aldo Motors,DB9,Prata,2017
+9/4/2018,Aston Martin,Rio de Janeiro,77750,900,750,Ambassador Cars,DB9,Prata,2017
+3/12/2019,Aston Martin,Espírito Santo,25500,950,950,Three Country Cars,Vantage,Verde,2018
+4/16/2019,Rolls Royce,Minas Gerais,25500,325,1250,Carosse Des Papes,Camargue,Preto,2018
+3/12/2019,Aston Martin,Rio de Janeiro,25500,875,950,Classy Car Sales,DB9,Verde,2018
+4/16/2019,Rolls Royce,Rio de Janeiro,25500,250,1250,Style ‘N Ride,Camargue,Preto,2018
+3/3/2018,Rolls Royce,São Paulo,91750,975,550,Honest John,Prata Ghost,Azul,2017
+3/3/2018,Rolls Royce,Rio de Janeiro,91750,900,550,Embassy Motors,Camargue,Azul,2017
+9/4/2016,Aston Martin,São Paulo,75000,1000,750,Aldo Motors,DB9,Prata,2015
+9/4/2016,Aston Martin,São Paulo,75000,1000,750,Aldo Motors,DB9,Prata,2015
+7/1/2018,Jaguar,São Paulo,42250,1725,486,Wheels'R'Us,XK,Prata,2017
+7/2/2019,Jaguar,Rio de Janeiro,42250,425,987,Rocky Riding,XK,Púrpura,2018
+11/2/2019,Jaguar,São Paulo,42250,475,750,Wheels'R'Us,XK,Prata,2018
+1/1/2018,Jaguar,São Paulo,42250,475,1250,Cut'n'Shut,XJ6,Verde,2017
+4/2/2019,Jaguar,Bahia,42250,25,325,Karz,XK,Verde,2018
+10/2/2019,Jaguar,Rio de Janeiro,42250,25,325,Rocky Riding,XK,Vermelho,2018
+7/1/2018,Jaguar,Rio de Janeiro,42250,1650,486,BritWheels,XK,Prata,2017
+7/2/2019,Jaguar,Rio de Janeiro,42250,350,987,Buckingham Palace Car Services,XK,Púrpura,2018
+11/2/2019,Jaguar,Rio de Janeiro,42250,400,750,Sporty Types Corp,XK,Prata,2018
+1/1/2018,Jaguar,Rio de Janeiro,42250,400,1250,BritWheels,XK,Verde,2017
+4/2/2019,Jaguar,Rio de Janeiro,42250,-50,325,Classy Car Sales,XK,Verde,2018
+10/2/2019,Jaguar,Rio de Janeiro,42250,-50,325,Buckingham Palace Car Services,XK,Vermelho,2018
+2/11/2017,Aston Martin,Minas Gerais,22750,975,950,Carosse Des Papes,Vantage,Verde,2017
+4/15/2017,Rolls Royce,Minas Gerais,22750,350,1250,Vive la Vitesse!,Camargue,Preto,2017
+3/3/2016,Rolls Royce,São Paulo,89000,1000,550,Honest John,Prata Ghost,Azul,2016
+3/2/2019,TVR,Paraná,44000,25,325,Costa Del Speed,Tuscan,Azul,2019
+8/2/2019,Jaguar,Minas Gerais,44000,25,325,Les Arnaqueurs,XK,Prata,2019
+11/2/2019,TVR,São Paulo,44000,25,325,Wheels'R'Us,Tuscan,Azul,2019
+1/2/2019,Jaguar,São Paulo,44000,25,325,Olde Englande,XJ6,Azul,2019
+8/2/2019,Jaguar,Rio de Janeiro,44000,-50,325,Tweedy Wheels,XK,Prata,2019
+11/2/2019,TVR,Rio de Janeiro,44000,-50,325,Sporty Types Corp,Tuscan,Azul,2019
+1/2/2019,Jaguar,Rio de Janeiro,44000,-50,325,BritWheels,XK,Azul,2019
+6/1/2016,Jaguar,São Paulo,39500,500,486,Honest John,XK,Azul,2016
+6/2/2017,Jaguar,Espírito Santo,39500,450,987,Voitures Diplomatiques S.A.,XK,Púrpura,2017
+10/2/2017,Jaguar,São Paulo,39500,500,750,Wheels'R'Us,XK,Prata,2017
+12/2/2017,Jaguar,São Paulo,39500,500,1250,Cut'n'Shut,XJ6,Verde,2017
+3/2/2017,Jaguar,Paraná,39500,50,325,Costa Del Speed,XK,Verde,2017
+9/2/2017,Jaguar,São Paulo,39500,50,325,Wheels'R'Us,XK,Verde,2017
+12/2/2019,Aston Martin,São Paulo,132750,1725,658,Cut'n'Shut,Rapide,Vermelho,2019
+12/2/2019,Aston Martin,Rio de Janeiro,132750,1650,658,BritWheels,DB9,Vermelho,2019
+5/2/2019,Triumph,São Paulo,25250,25,325,Bright Orange,TR4,Azul,2019
+7/2/2019,Triumph,São Paulo,25250,25,325,Cut'n'Shut,TR5,Prata,2019
+9/2/2019,Triumph,São Paulo,25250,25,325,Olde Englande,TR4,Azul,2019
+5/2/2019,Triumph,Rio de Janeiro,25250,-50,325,Style ‘N Ride,TR4,Azul,2019
+7/2/2019,Triumph,Rio de Janeiro,25250,-50,325,BritWheels,TR4,Prata,2019
+9/2/2019,Triumph,Rio de Janeiro,25250,-50,325,Style ‘N Ride,TR4,Azul,2019
+2/2/2017,TVR,Bahia,41250,50,325,Karz,Tuscan,Azul,2017
+7/2/2017,Jaguar,São Paulo,41250,50,325,Honest John,XK,Prata,2017
+10/2/2017,TVR,Rio de Janeiro,41250,50,325,Rocky Riding,Tuscan,Azul,2017
+12/2/2017,Jaguar,São Paulo,41250,50,325,Bright Orange,XJ6,Azul,2017
+5/1/2018,Jaguar,São Paulo,46750,475,486,Bright Orange,XK,Prata,2018
+11/1/2018,Jaguar,São Paulo,46750,475,987,Aldo Motors,XJ6,Verde,2018
+1/2/2019,Jaguar,São Paulo,46750,1725,987,Honest John,XK,Prata,2019
+3/2/2019,Jaguar,São Paulo,46750,475,987,Cut'n'Shut,XK,Púrpura,2019
+5/1/2018,Jaguar,Rio de Janeiro,46750,400,486,Style ‘N Ride,XK,Prata,2018
+11/1/2018,Jaguar,Rio de Janeiro,46750,400,987,BritWheels,XK,Verde,2018
+1/2/2019,Jaguar,Rio de Janeiro,46750,1650,987,Embassy Motors,XK,Prata,2019
+3/2/2019,Jaguar,Rio de Janeiro,46750,400,987,BritWheels,XK,Púrpura,2019
+11/26/2019,Aston Martin,Espírito Santo,40440,950,1250,Jungfrau,DB9,Verde,2019
+11/26/2019,Aston Martin,Espírito Santo,40440,950,1250,Jungfrau,DB9,Verde,2019
+11/26/2019,Aston Martin,Rio de Janeiro,40440,875,1250,Ambassador Cars,DB9,Verde,2019
+11/2/2017,Aston Martin,São Paulo,130000,1750,658,Wheels'R'Us,Rapide,Vermelho,2017
+3/1/2018,Jaguar,Espírito Santo,47750,75,486,Voitures Diplomatiques S.A.,XJ6,Verde,2018
+3/1/2018,Jaguar,Rio de Janeiro,47750,0,486,Ambassador Cars,XK,Verde,2018
+4/2/2017,Triumph,São Paulo,22500,50,325,Impressive Wheels,TR4,Azul,2017
+6/2/2017,Triumph,Paraná,22500,50,325,Costa Del Speed,TR5,Prata,2017
+8/2/2017,Triumph,São Paulo,22500,50,325,Wheels'R'Us,TR4,Azul,2017
+3/2/2019,Triumph,São Paulo,28000,25,325,Honest John,TR5,Púrpura,2019
+8/2/2019,Triumph,São Paulo,28000,50,325,Wheels'R'Us,TR5,Azul,2019
+10/2/2019,Triumph,São Paulo,28000,25,325,Impressive Wheels,TR4,Vermelho,2019
+11/2/2019,Triumph,São Paulo,28000,25,325,Cut'n'Shut,TR7,Vermelho,2019
+12/2/2019,Triumph,São Paulo,28000,25,325,Bright Orange,TR4,Verde,2019
+1/9/2019,Triumph,Minas Gerais,28000,950,450,Chateau Moi,TR5,Prata,2019
+3/2/2019,Triumph,Rio de Janeiro,28000,-50,325,Embassy Motors,TR4,Púrpura,2019
+8/2/2019,Triumph,Rio de Janeiro,28000,50,325,Sporty Types Corp,TR4,Azul,2019
+10/2/2019,Triumph,Rio de Janeiro,28000,-50,325,Ambassador Cars,TR4,Vermelho,2019
+11/2/2019,Triumph,Rio de Janeiro,28000,-50,325,Classy Car Sales,TR4,Vermelho,2019
+12/2/2019,Triumph,Rio de Janeiro,28000,-50,325,British Luxury Automobile Corp,TR4,Verde,2019
+1/9/2019,Triumph,Rio de Janeiro,28000,875,450,Embassy Motors,TR4,Prata,2019
+4/1/2016,Jaguar,Minas Gerais,44000,500,486,Les Arnaqueurs,XK,Prata,2016
+10/1/2016,Jaguar,Espírito Santo,44000,1750,987,Voitures Diplomatiques S.A.,XJ6,Verde,2016
+12/1/2016,Jaguar,São Paulo,44000,500,987,Aldo Motors,XK,Preto,2016
+2/2/2017,Jaguar,São Paulo,44000,500,987,Bright Orange,XK,Púrpura,2017
+11/25/2017,Aston Martin,Minas Gerais,37690,975,1250,Vive la Vitesse!,DB9,Verde,2017
+2/1/2016,Jaguar,Rio de Janeiro,45000,450,486,Rocky Riding,XJ6,Verde,2016
+2/2/2017,Triumph,São Paulo,25250,50,325,Smooth Riders,TR5,Púrpura,2017
+7/2/2017,Triumph,São Paulo,25250,50,325,Cut'n'Shut,TR5,Azul,2017
+9/2/2017,Triumph,São Paulo,25250,50,325,,TR4,Vermelho,2017
+10/2/2017,Triumph,São Paulo,25250,50,325,Impressive Wheels,TR7,Vermelho,2017
+11/2/2017,Triumph,São Paulo,25250,50,325,Cut'n'Shut,TR4,Verde,2017
+12/2/2017,Triumph,São Paulo,1000000,50,450,Bright Orange,TR5,Prata,2017
+2/2/2018,Rolls Royce,São Paulo,90750,975,550,Bright Orange,Prata Ghost,Verde,2018
+2/2/2018,Rolls Royce,Rio de Janeiro,90750,900,550,Style ‘N Ride,Camargue,Verde,2018
+2/1/2018,Bentley,São Paulo,42250,475,1250,Bright Orange,Continental,Azul,2018
+8/2/2019,Bentley,São Paulo,42250,750,486,Honest John,Continental,Púrpura,2019
+2/2/2019,Jaguar,São Paulo,42250,25,250,Impressive Wheels,XJ6,Púrpura,2019
+3/2/2019,Jaguar,São Paulo,42250,25,250,Olde Englande,XJ6,Verde,2019
+4/2/2019,Jaguar,São Paulo,42250,25,,Smooth Riders,XJ6,Preto,2019
+8/2/2019,Jaguar,São Paulo,42250,25,250,Aldo Motors,XJ6,Prata,2019
+9/2/2019,Jaguar,São Paulo,42250,25,250,Honest John,XK,Prata,2019
+11/2/2019,Jaguar,São Paulo,42250,25,250,Bright Orange,XJ6,Prata,2019
+2/1/2018,Bentley,Rio de Janeiro,42250,400,1250,Style ‘N Ride,Continental,Azul,2018
+8/2/2019,Bentley,Rio de Janeiro,42250,675,486,Embassy Motors,Continental,Púrpura,2019
+2/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,BritWheels,XK,Púrpura,2019
+3/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,BritWheels,XK,Verde,2019
+4/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,BritWheels,XK,Preto,2019
+8/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,Ambassador Cars,XK,Prata,2019
+9/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,Embassy Motors,XK,Prata,2019
+11/2/2019,Jaguar,Rio de Janeiro,42250,-50,250,Style ‘N Ride,XK,Prata,2019
+5/2/2019,MGB,São Paulo,25250,25,325,Cut'n'Shut,GT,Vermelho,2019
+7/2/2019,MGB,São Paulo,25250,25,325,Bright Orange,GT,Vermelho,2019
+9/2/2019,MGB,São Paulo,25250,25,325,Aldo Motors,GT,Verde,2019
+11/2/2019,MGB,São Paulo,25250,25,325,Bright Orange,GT,Prata,2019
+2/2/2019,Triumph,São Paulo,25250,25,325,Smooth Riders,TR4,Preto,2019
+4/2/2019,Triumph,São Paulo,25250,50,325,Impressive Wheels,TR7,Verde,2019
+6/2/2019,Triumph,Paraná,25250,25,325,Costa Del Speed,TR4,Prata,2019
+5/2/2019,MGB,Rio de Janeiro,25250,-50,325,BritWheels,GT,Vermelho,2019
+7/2/2019,MGB,Rio de Janeiro,25250,-50,325,Style ‘N Ride,GT,Vermelho,2019
+9/2/2019,MGB,Rio de Janeiro,25250,-50,325,Ambassador Cars,GT,Verde,2019
+11/2/2019,MGB,Rio de Janeiro,25250,-50,325,Style ‘N Ride,GT,Prata,2019
+2/2/2019,Triumph,Rio de Janeiro,25250,-50,325,Union Jack Sports Cars,TR4,Preto,2019
+4/1/2018,Jaguar,Minas Gerais,42250,475,486,Les Arnaqueurs,XJ12,Preto,2018
+12/1/2018,Jaguar,São Paulo,42250,475,987,Aldo Motors,XK,Púrpura,2018
+4/2/2019,Jaguar,São Paulo,42250,475,987,Wheels'R'Us,XJ6,Vermelho,2019
+8/2/2019,Jaguar,São Paulo,42250,425,750,Crippen & Co,XK,Verde,2019
+10/2/2019,Jaguar,São Paulo,42250,475,750,Wheels'R'Us,XK,Prata,2019
+12/2/2019,Jaguar,São Paulo,42250,475,1250,Cut'n'Shut,XK,Prata,2019
+9/23/2019,Aston Martin,Espírito Santo,39750,0,1250,Jungfrau,DB7,Preto,2019
+4/1/2018,Jaguar,Rio de Janeiro,42250,400,486,Ambassador Cars,XK,Preto,2018
+12/1/2018,Jaguar,Rio de Janeiro,42250,400,987,Ambassador Cars,XK,Púrpura,2018
+4/2/2019,Jaguar,Rio de Janeiro,42250,400,987,Sporty Types Corp,XK,Vermelho,2019
+8/2/2019,Jaguar,Rio de Janeiro,42250,350,750,Union Jack Sports Cars,XK,Verde,2019
+10/2/2019,Jaguar,Rio de Janeiro,42250,400,750,Sporty Types Corp,XK,Prata,2019
+12/2/2019,Jaguar,Rio de Janeiro,42250,400,1250,BritWheels,XK,Prata,2019
+9/23/2019,Aston Martin,Rio de Janeiro,39750,-75,1250,Buckingham Palace Car Services,DB9,Preto,2019
+6/20/2019,Aston Martin,Minas Gerais,40440,950,950,Vive la Vitesse!,DB7,Prata,2019
+6/20/2019,Aston Martin,Rio de Janeiro,40440,875,950,Union Jack Sports Cars,DB9,Prata,2019
+2/2/2016,Rolls Royce,São Paulo,1000000,1000,550,Bright Orange,Prata Ghost,Verde,2016
+4/2/2019,Bentley,Minas Gerais,44000,750,750,Les Arnaqueurs,Azure,Azul,2019
+7/2/2019,Jaguar,São Paulo,44000,25,250,Luxury Rentals,XJ6,Prata,2019
+4/2/2019,Bentley,Rio de Janeiro,44000,675,750,Tweedy Wheels,Continental,Azul,2019
+7/2/2019,Jaguar,Rio de Janeiro,44000,-50,250,BritWheels,XK,Prata,2019
+1/1/2016,Bentley,São Paulo,39500,500,1250,Cut'n'Shut,Continental,Azul,2016
+7/2/2017,Bentley,São Paulo,39500,500,486,Aldo Motors,Continental,Púrpura,2017
+1/2/2017,Jaguar,São Paulo,39500,50,250,Olde Englande,XJ6,Púrpura,2017
+2/2/2017,Jaguar,São Paulo,39500,50,250,Impressive Wheels,XJ6,Verde,2017
+3/2/2017,Jaguar,São Paulo,39500,50,250,Olde Englande,XJ6,Preto,2017
+7/2/2017,Jaguar,São Paulo,39500,50,,Luxury Rentals,XJ6,Prata,2017
+8/2/2017,Jaguar,São Paulo,39500,50,250,Aldo Motors,XK,Prata,2017
+10/2/2017,Jaguar,São Paulo,39500,50,250,Honest John,XJ6,Prata,2017
+4/2/2017,MGB,São Paulo,22500,50,325,Wheels'R'Us,GT,Vermelho,2017
+4/2/2017,MGB,São Paulo,22500,50,325,Wheels'R'Us,GT,Vermelho,2017
+6/2/2017,MGB,São Paulo,22500,50,325,Cut'n'Shut,GT,Vermelho,2017
+8/2/2017,MGB,São Paulo,22500,50,325,Honest John,GT,Verde,2017
+10/2/2017,MGB,São Paulo,22500,50,325,Honest John,GT,Prata,2017
+1/2/2017,Triumph,São Paulo,22500,50,325,Luxury Rentals,TR4,Preto,2017
+3/2/2017,Triumph,São Paulo,22500,50,325,Honest John,TR7,Verde,2017
+5/2/2017,Triumph,São Paulo,22500,50,325,Bright Orange,TR4,Prata,2017
+3/1/2016,Jaguar,Espírito Santo,39500,0,486,Voitures Diplomatiques S.A.,XJ12,Preto,2016
+11/1/2016,Jaguar,São Paulo,39500,500,987,Aldo Motors,XK,Púrpura,2016
+3/2/2017,Jaguar,São Paulo,39500,500,987,Cut'n'Shut,XJ6,Vermelho,2017
+7/2/2017,Jaguar,Rio de Janeiro,39500,450,750,Rocky Riding,XK,Verde,2017
+9/2/2017,Jaguar,Minas Gerais,39500,500,750,Les Arnaqueurs,XK,Azul,2017
+11/2/2017,Jaguar,São Paulo,39500,500,1250,Wheels'R'Us,XK,Prata,2017
+7/22/2017,Aston Martin,Espírito Santo,37000,275,1250,Three Country Cars,DB7,Preto,2017
+5/19/2017,Aston Martin,Minas Gerais,37690,975,950,Chateau Moi,DB7,Prata,2017
+3/2/2017,Bentley,São Paulo,41250,775,750,Wheels'R'Us,Azure,Azul,2017
+6/2/2017,Jaguar,São Paulo,41250,50,250,Premium Motor Vehicles,XJ6,Prata,2017
+6/2/2019,MGB,São Paulo,25250,50,325,Cut'n'Shut,GT,Vermelho,2019
+1/2/2019,MGB,São Paulo,25250,25,325,Luxury Rentals,GT,Verde,2019
+6/2/2019,MGB,Rio de Janeiro,25250,50,325,BritWheels,GT,Vermelho,2019
+1/2/2019,MGB,Rio de Janeiro,25250,-50,325,Union Jack Sports Cars,GT,Verde,2019
+3/1/2018,Bentley,São Paulo,46750,475,1250,Bright Orange,Arnage,Prata,2018
+4/1/2018,Bentley,São Paulo,46750,750,987,Honest John,Azure,Vermelho,2018
+10/1/2018,Bentley,Minas Gerais,46750,475,987,Les Arnaqueurs,Turbo R,Prata,2018
+12/2/2019,Bentley,São Paulo,46750,425,486,Aldo Motors,Azure,Azul,2019
+1/2/2019,Bentley,Paraná,46750,25,486,Costa Del Speed,Turbo R,Prata,2019
+3/1/2018,Bentley,Rio de Janeiro,46750,400,1250,Style ‘N Ride,Continental,Prata,2018
+4/1/2018,Bentley,Rio de Janeiro,46750,675,987,Embassy Motors,Continental,Vermelho,2018
+10/1/2018,Bentley,Rio de Janeiro,46750,400,987,Tweedy Wheels,Continental,Prata,2018
+12/2/2019,Bentley,Rio de Janeiro,46750,350,486,Ambassador Cars,Continental,Azul,2019
+2/1/2018,Jaguar,Rio de Janeiro,46750,425,486,Rocky Riding,XK,Púrpura,2018
+6/1/2018,Jaguar,São Paulo,46750,475,486,Honest John,XJ12,Prata,2018
+8/1/2018,Jaguar,São Paulo,46750,475,486,Cut'n'Shut,XK,Verde,2018
+2/2/2019,Jaguar,São Paulo,46750,475,987,Bright Orange,XK,Verde,2019
+6/2/2019,Jaguar,Espírito Santo,46750,425,987,Voitures Diplomatiques S.A.,XJ6,Vermelho,2019
+2/1/2018,Jaguar,Rio de Janeiro,1000000,350,486,Ambassador Cars,XK,Púrpura,2018
+6/1/2018,Jaguar,Rio de Janeiro,46750,400,486,Sporty Types Corp,XK,Prata,2018
+8/1/2018,Jaguar,Rio de Janeiro,46750,400,486,Sporty Types Corp,XK,Verde,2018
+2/2/2019,Jaguar,Rio de Janeiro,46750,400,987,Style ‘N Ride,XK,Verde,2019
+6/2/2019,Jaguar,Rio de Janeiro,46750,350,987,British Luxury Automobile Corp,XK,Vermelho,2019
+3/13/2019,Aston Martin,Espírito Santo,39750,950,1250,Jungfrau,Vantage,Prata,2019
+5/18/2019,Aston Martin,Espírito Santo,39750,950,1250,Jungfrau,DB7,Azul,2019
+3/13/2019,Aston Martin,Rio de Janeiro,39750,875,1250,Style ‘N Ride,DB9,Prata,2019
+5/18/2019,Aston Martin,Rio de Janeiro,39750,875,1250,Tweedy Wheels,DB9,Azul,2019
+10/24/2019,Aston Martin,Espírito Santo,40440,250,1250,Jungfrau,DB9,Vermelho,2019
+10/4/2018,Aston Martin,Rio de Janeiro,40440,650,1250,Ambassador Cars,DB9,Prata,2018
+10/24/2019,Aston Martin,Rio de Janeiro,40440,175,1250,British Luxury Automobile Corp,DB9,Vermelho,2019
+5/2/2017,MGB,São Paulo,22500,50,325,Cut'n'Shut,GT,Vermelho,2017
+12/2/2017,MGB,São Paulo,22500,50,325,Aldo Motors,GT,Verde,2017
+2/1/2016,Bentley,São Paulo,44000,500,1250,Bright Orange,Arnage,Azul,2016
+3/1/2016,Bentley,São Paulo,44000,500,987,Bright Orange,Azure,Vermelho,2016
+9/1/2016,Bentley,Rio de Janeiro,44000,775,987,Rocky Riding,Turbo R,Prata,2016
+11/2/2017,Bentley,São Paulo,44000,450,486,Honest John,Azure,Azul,2017
+12/2/2017,Bentley,São Paulo,44000,450,486,Aldo Motors,Turbo R,Prata,2017
+4/2/2019,MGB,São Paulo,28000,25,325,Wheels'R'Us,GT,Vermelho,2019
+8/2/2019,MGB,São Paulo,28000,25,325,Honest John,GT,Azul,2019
+10/2/2019,MGB,São Paulo,28000,50,325,Honest John,GT,Prata,2019
+12/2/2019,MGB,São Paulo,28000,25,325,Aldo Motors,GT,Azul,2019
+4/2/2019,MGB,Rio de Janeiro,28000,-50,325,Sporty Types Corp,GT,Vermelho,2019
+8/2/2019,MGB,Rio de Janeiro,28000,-50,325,Embassy Motors,GT,Azul,2019
+10/2/2019,MGB,Rio de Janeiro,28000,50,325,Embassy Motors,GT,Prata,2019
+12/2/2019,MGB,Rio de Janeiro,28000,-50,325,Ambassador Cars,GT,Azul,2019
+1/1/2016,Jaguar,Rio de Janeiro,44000,450,486,Rocky Riding,XK,Púrpura,2016
+5/1/2016,Jaguar,São Paulo,44000,500,486,Bright Orange,XJ12,Prata,2016
+7/1/2016,Jaguar,São Paulo,44000,1750,486,Wheels'R'Us,XK,Verde,2016
+1/2/2017,Jaguar,São Paulo,44000,1750,987,Honest John,XK,Verde,2017
+5/2/2017,Jaguar,São Paulo,44000,500,987,Crippen & Co,XJ6,Vermelho,2017
+3/12/2017,Aston Martin,Espírito Santo,37000,975,1250,Three Country Cars,Vantage,Prata,2017
+5/17/2017,Aston Martin,Espírito Santo,37000,350,1250,Three Country Cars,DB7,Azul,2017
+9/23/2017,Aston Martin,Espírito Santo,37690,275,1250,Jungfrau,DB9,Vermelho,2017
+11/27/2017,Aston Martin,Minas Gerais,37690,975,1250,Carosse Des Papes,DB9,Prata,2017
+3/2/2017,MGB,São Paulo,25250,50,325,Wheels'R'Us,GT,Vermelho,2017
+7/2/2017,MGB,São Paulo,25250,50,325,Bright Orange,GT,Azul,2017
+9/2/2017,MGB,São Paulo,25250,50,325,Aldo Motors,GT,Prata,2017
+11/2/2017,MGB,São Paulo,25250,50,325,Bright Orange,GT,Azul,2017
+6/2/2019,Aston Martin,São Paulo,105250,425,852,Honest John,DB4,Prata,2019
+6/2/2019,Aston Martin,Rio de Janeiro,105250,350,852,Embassy Motors,DB9,Prata,2019
+9/2/2019,Jaguar,Minas Gerais,42250,475,750,Les Arnaqueurs,XK,Preto,2019
+9/2/2019,Jaguar,Rio de Janeiro,42250,400,750,Tweedy Wheels,XK,Preto,2019
+4/15/2019,Aston Martin,Minas Gerais,48550,325,950,Vive la Vitesse!,DB7,Azul,2019
+5/17/2019,Aston Martin,Espírito Santo,48550,325,1250,Three Country Cars,Vantage,Vermelho,2019
+5/19/2019,Aston Martin,Minas Gerais,48550,0,1250,Chateau Moi,Vantage,Verde,2019
+7/22/2019,Rolls Royce,Espírito Santo,48550,250,1250,Three Country Cars,Camargue,Púrpura,2019
+4/15/2019,Aston Martin,Rio de Janeiro,48550,250,950,Style ‘N Ride,DB9,Azul,2019
+5/17/2019,Aston Martin,Rio de Janeiro,48550,250,1250,Ambassador Cars,DB9,Vermelho,2019
+5/19/2019,Aston Martin,Rio de Janeiro,48550,-75,1250,Embassy Motors,DB9,Verde,2019
+7/22/2019,Rolls Royce,Rio de Janeiro,48550,175,1250,Sporty Types Corp,Camargue,Púrpura,2019
+5/2/2017,Aston Martin,São Paulo,102500,500,852,Bright Orange,DB4,Prata,2017
+8/2/2017,Jaguar,São Paulo,39500,450,750,Crippen & Co,XK,Preto,2017
+4/4/2018,Rolls Royce,São Paulo,94750,1475,550,Wheels'R'Us,Camargue,Prata,2018
+12/4/2018,Aston Martin,São Paulo,157750,1475,750,Bright Orange,Vanquish,Prata,2018
+4/4/2018,Rolls Royce,Rio de Janeiro,94750,1400,550,Sporty Types Corp,Camargue,Prata,2018
+12/4/2018,Aston Martin,Rio de Janeiro,157750,1400,750,Style ‘N Ride,DB9,Prata,2018
+3/14/2017,Aston Martin,Minas Gerais,45800,975,950,Chateau Moi,DB7,Azul,2017
+4/16/2017,Aston Martin,Minas Gerais,45800,350,1250,Carosse Des Papes,Vantage,Vermelho,2017
+5/18/2017,Aston Martin,Espírito Santo,45800,975,1250,Jungfrau,Vantage,Verde,2017
+7/21/2017,Rolls Royce,Minas Gerais,45800,975,1250,Carosse Des Papes,Camargue,Azul,2017
+3/2/2019,MGB,São Paulo,42250,25,325,Wheels'R'Us,GT,Verde,2019
+3/2/2019,MGB,Rio de Janeiro,42250,-50,325,Sporty Types Corp,GT,Verde,2019
+4/4/2016,Rolls Royce,São Paulo,92000,1500,550,Wheels'R'Us,Camargue,Prata,2016
+11/4/2016,Aston Martin,São Paulo,155000,1500,750,Wheels'R'Us,Vanquish,Azul,2016
+2/2/2017,MGB,São Paulo,39500,50,325,Olde Englande,GT,Verde,2017
+4/2/2019,Rolls Royce,São Paulo,112750,475,987,Bright Orange,Prata Ghost,Verde,2019
+3/2/2019,Aston Martin,São Paulo,112750,475,963,Cut'n'Shut,DB4,Preto,2019
+5/2/2019,Aston Martin,São Paulo,112750,475,147,Bright Orange,DB4,Azul,2019
+4/2/2019,Rolls Royce,Rio de Janeiro,112750,400,987,Style ‘N Ride,Camargue,Verde,2019
+3/2/2019,Aston Martin,Rio de Janeiro,112750,400,963,BritWheels,DB9,Preto,2019
+5/2/2019,Aston Martin,Rio de Janeiro,112750,400,147,Ambassador Cars,DB9,Azul,2019
+2/2/2019,MGB,São Paulo,42250,25,325,Olde Englande,GT,Vermelho,2019
+2/2/2019,MGB,Rio de Janeiro,42250,-50,325,British Luxury Automobile Corp,GT,Vermelho,2019
+3/2/2017,Rolls Royce,São Paulo,110000,990,987,Cut'n'Shut,Prata Ghost,Verde,2017
+2/2/2017,Aston Martin,São Paulo,110000,500,963,Cut'n'Shut,DB4,Verde,2017
+4/2/2017,Aston Martin,São Paulo,110000,0,147,Bright Orange,DB4,Azul,2017
+1/2/2017,MGB,São Paulo,39500,50,325,Wheels'R'Us,GT,Verde,2017
+8/2/2019,Rolls Royce,São Paulo,105250,975,987,Honest John,Prata Ghost,Preto,2019
+8/2/2019,Rolls Royce,Rio de Janeiro,105250,900,987,Embassy Motors,Camargue,Preto,2019
+7/2/2017,Rolls Royce,São Paulo,102500,500,987,Aldo Motors,Prata Ghost,Preto,2017
+1/10/2019,Aston Martin,Minas Gerais,77250,950,1250,Vive la Vitesse!,DB7,Vermelho,2019
+3/14/2019,Rolls Royce,Minas Gerais,77250,950,1250,Chateau Moi,Camargue,Prata,2019
+1/10/2019,Aston Martin,Rio de Janeiro,77250,875,1250,BritWheels,DB9,Vermelho,2019
+3/14/2019,Rolls Royce,Rio de Janeiro,77250,875,1250,Style ‘N Ride,Camargue,Prata,2019
+10/4/2018,Rolls Royce,São Paulo,97750,725,750,Aldo Motors,Camargue,Prata,2018
+1/1/2018,Aston Martin,São Paulo,122750,1475,550,Honest John,DBS,Azul,2018
+10/4/2018,Rolls Royce,Rio de Janeiro,97750,650,750,Ambassador Cars,Camargue,Prata,2018
+1/1/2018,Aston Martin,Rio de Janeiro,122750,1400,550,Embassy Motors,DB9,Azul,2018
+1/9/2017,Aston Martin,Minas Gerais,74500,975,1250,Chateau Moi,DB7,Vermelho,2017
+3/13/2017,Rolls Royce,Espírito Santo,74500,975,1250,Jungfrau,Camargue,Prata,2017
+10/4/2016,Rolls Royce,São Paulo,95000,750,750,Aldo Motors,Camargue,Vermelho,2016
+1/1/2016,Aston Martin,São Paulo,120000,1500,550,Honest John,DBS,Azul,2016
+7/2/2019,Rolls Royce,São Paulo,112750,475,951,Aldo Motors,Prata Seraph,Vermelho,2019
+10/2/2019,Aston Martin,São Paulo,112750,425,486,Bright Orange,DB9,Azul,2019
+6/1/2018,Bentley,São Paulo,112750,750,987,Aldo Motors,Continental,Prata,2018
+7/1/2018,Bentley,São Paulo,112750,750,1250,Aldo Motors,Continental,Prata,2018
+11/1/2018,Bentley,São Paulo,112750,425,1250,Aldo Motors,Continental,Prata,2018
+7/2/2019,Rolls Royce,Rio de Janeiro,112750,400,951,Ambassador Cars,Camargue,Vermelho,2019
+10/2/2019,Aston Martin,Rio de Janeiro,112750,350,486,Sporty Types Corp,DB9,Azul,2019
+6/1/2018,Bentley,Rio de Janeiro,112750,675,987,Ambassador Cars,Continental,Prata,2018
+7/1/2018,Bentley,Rio de Janeiro,112750,675,1250,Ambassador Cars,Continental,Prata,2018
+11/1/2018,Bentley,Rio de Janeiro,112750,350,1250,Ambassador Cars,Continental,Prata,2018
+6/2/2017,Rolls Royce,São Paulo,110000,1750,951,Aldo Motors,Prata Seraph,Vermelho,2017
+9/2/2017,Aston Martin,São Paulo,110000,0,486,Honest John,DB9,Azul,2017
+5/1/2016,Bentley,São Paulo,110000,775,987,Honest John,Continental,Prata,2016
+6/1/2016,Bentley,São Paulo,110000,775,1250,Aldo Motors,Continental,Púrpura,2016
+10/1/2016,Bentley,Minas Gerais,110000,500,1250,Les Arnaqueurs,Continental,Prata,2016
+2/11/2019,Aston Martin,Minas Gerais,72000,950,1250,Carosse Des Papes,DB7,Azul,2019
+11/25/2019,Rolls Royce,Minas Gerais,72000,0,950,Vive la Vitesse!,Camargue,Azul,2019
+2/11/2019,Aston Martin,Rio de Janeiro,72000,875,1250,Style ‘N Ride,DB9,Azul,2019
+11/25/2019,Rolls Royce,Rio de Janeiro,72000,-75,950,Classy Car Sales,Camargue,Azul,2019
+,,,,,,,,,
+1/2/2019,Aston Martin,Minas Gerais,181250,1725,570,Les Arnaqueurs,Zagato,Verde,2019
+1/2/2019,Aston Martin,Rio de Janeiro,181250,1650,570,Tweedy Wheels,DB9,Verde,2019
+1/10/2017,Aston Martin,Minas Gerais,69250,975,1250,Vive la Vitesse!,DB7,Azul,2017
+10/24/2017,Rolls Royce,Espírito Santo,69250,275,950,Jungfrau,Camargue,Azul,2017
+6/4/2018,Aston Martin,São Paulo,112750,475,550,Bright Orange,DBS,Púrpura,2018
+6/4/2018,Aston Martin,Rio de Janeiro,112750,400,550,Style ‘N Ride,DB9,Púrpura,2018
+12/2/2019,Rolls Royce,São Paulo,132750,1725,321,Wheels'R'Us,Prata Ghost,Vermelho,2019
+12/2/2019,Rolls Royce,Rio de Janeiro,132750,1650,321,Sporty Types Corp,Camargue,Vermelho,2019
+12/4/2016,Aston Martin,São Paulo,178500,1500,570,Cut'n'Shut,Zagato,Verde,2016
+6/4/2016,Aston Martin,São Paulo,110000,500,550,Bright Orange,DBS,Púrpura,2016
+11/2/2017,Rolls Royce,São Paulo,130000,1750,321,Cut'n'Shut,Prata Ghost,Vermelho,2017
+7/21/2019,Aston Martin,Minas Gerais,77250,950,1250,Carosse Des Papes,Vantage,Prata,2019
+11/27/2019,Aston Martin,Minas Gerais,77250,950,1250,Carosse Des Papes,DB7,Prata,2019
+7/21/2019,Aston Martin,Rio de Janeiro,77250,875,1250,Style ‘N Ride,DB9,Prata,2019
+11/27/2019,Aston Martin,Rio de Janeiro,77250,875,1250,Embassy Motors,DB9,Prata,2019
+6/20/2017,Aston Martin,Minas Gerais,74500,975,1250,Vive la Vitesse!,Vantage,Prata,2017
+11/26/2017,Aston Martin,Espírito Santo,74500,975,1250,Jungfrau,DB7,Prata,2017
+9/1/2018,Jaguar,Rio de Janeiro,112750,1725,486,Rocky Riding,XJ12,Azul,2018
+9/1/2018,Jaguar,Rio de Janeiro,112750,1650,486,Sporty Types Corp,XK,Azul,2018
+8/1/2016,Jaguar,São Paulo,110000,500,486,Cut'n'Shut,XJ12,Azul,2016
+8/2/2019,Aston Martin,São Paulo,127250,425,984,Aldo Motors,Vanquish,Verde,2019
+8/2/2019,Aston Martin,Rio de Janeiro,127250,350,984,Sporty Types Corp,DB9,Verde,2019
+7/2/2017,Aston Martin,São Paulo,124500,450,984,Aldo Motors,Vanquish,Verde,2017
+2/2/2019,Rolls Royce,São Paulo,132750,1725,570,Wheels'R'Us,Prata Ghost,Prata,2019
+5/2/2019,Rolls Royce,São Paulo,132750,1725,654,Honest John,Camargue,Preto,2019
+9/2/2019,Rolls Royce,São Paulo,132750,425,750,Bright Orange,Prata Shadow,Verde,2019
+9/2/2019,Aston Martin,São Paulo,132750,75,895,Honest John,DB9,Prata,2019
+2/2/2019,Rolls Royce,Rio de Janeiro,132750,1650,570,Sporty Types Corp,Camargue,Prata,2019
+5/2/2019,Rolls Royce,Rio de Janeiro,132750,1650,654,Embassy Motors,Camargue,Preto,2019
+9/2/2019,Rolls Royce,Rio de Janeiro,132750,350,750,Style ‘N Ride,Camargue,Verde,2019
+9/2/2019,Aston Martin,Rio de Janeiro,132750,0,895,BritWheels,DB9,Prata,2019
+1/2/2017,Rolls Royce,Minas Gerais,130000,1750,570,Les Arnaqueurs,Prata Ghost,Prata,2017
+4/2/2017,Rolls Royce,São Paulo,130000,500,654,Bright Orange,Camargue,Azul,2017
+8/2/2017,Rolls Royce,São Paulo,130000,1000,750,Honest John,Prata Shadow,Verde,2017
+8/2/2017,Aston Martin,São Paulo,130000,450,895,Aldo Motors,DB9,Azul,2017
+5/2/2019,Jaguar,São Paulo,112750,475,987,Crippen & Co,XJ6,Vermelho,2019
+5/2/2019,Jaguar,Rio de Janeiro,112750,400,987,Union Jack Sports Cars,XK,Vermelho,2019
+4/2/2017,Jaguar,São Paulo,110000,500,987,Wheels'R'Us,XJ6,Vermelho,2017
+6/2/2019,Jaguar,Rio de Janeiro,122750,25,325,Rocky Riding,XK,Prata,2019
+6/2/2019,Jaguar,Rio de Janeiro,122750,-50,325,Buckingham Palace Car Services,XK,Prata,2019
+5/1/2018,Bentley,São Paulo,112750,750,1250,Honest John,Turbo R,Vermelho,2018
+8/1/2018,Bentley,Espírito Santo,112750,750,987,Voitures Diplomatiques S.A.,Continental,Verde,2018
+9/1/2018,Bentley,Rio de Janeiro,112750,750,1250,Rocky Riding,Azure,Preto,2018
+2/2/2019,Bentley,São Paulo,112750,475,1250,Cut'n'Shut,Continental,Azul,2019
+3/2/2019,Bentley,São Paulo,112750,750,750,Wheels'R'Us,Continental,Verde,2019
+5/2/2019,Bentley,São Paulo,112750,750,750,Crippen & Co,Turbo R,Vermelho,2019
+,,,,,,,,,
+5/1/2018,Bentley,Rio de Janeiro,112750,675,1250,Embassy Motors,Continental,Vermelho,2018
+8/1/2018,Bentley,Rio de Janeiro,112750,675,987,British Luxury Automobile Corp,Continental,Verde,2018
+9/1/2018,Bentley,Rio de Janeiro,112750,675,1250,Buckingham Palace Car Services,Continental,Preto,2018
+2/2/2019,Bentley,Rio de Janeiro,112750,400,1250,BritWheels,Continental,Azul,2019
+3/2/2019,Bentley,Rio de Janeiro,112750,675,750,Sporty Types Corp,Continental,Verde,2019
+5/2/2019,Bentley,Rio de Janeiro,112750,675,750,Union Jack Sports Cars,Continental,Vermelho,2019
+5/2/2017,Jaguar,Espírito Santo,120000,50,325,Voitures Diplomatiques S.A.,XK,Prata,2017
+10/1/2018,Jaguar,Espírito Santo,112750,1725,987,Voitures Diplomatiques S.A.,XJ12,Prata,2018
+10/1/2018,Jaguar,Rio de Janeiro,112750,1650,987,BritWheels,XK,Prata,2018
+4/1/2016,Bentley,São Paulo,110000,775,1250,Honest John,Turbo R,Vermelho,2016
+7/1/2016,Bentley,São Paulo,110000,775,987,Aldo Motors,Continental,Verde,2016
+8/1/2016,Bentley,Espírito Santo,110000,775,1250,Voitures Diplomatiques S.A.,Azure,Preto,2016
+1/2/2017,Bentley,São Paulo,110000,450,1250,Bright Orange,Continental,Azul,2017
+2/2/2017,Bentley,São Paulo,110000,500,750,Cut'n'Shut,Continental,Verde,2017
+4/2/2017,Bentley,Minas Gerais,110000,775,750,Les Arnaqueurs,Turbo R,Vermelho,2017
+9/1/2016,Jaguar,Rio de Janeiro,110000,1750,987,Rocky Riding,XJ12,Prata,2016
+7/4/2018,Aston Martin,Minas Gerais,127750,975,550,Les Arnaqueurs,DB7,Vermelho,2018
+7/4/2018,Aston Martin,Rio de Janeiro,127750,900,550,Tweedy Wheels,DB9,Vermelho,2018
+6/2/2019,Rolls Royce,São Paulo,181250,1725,321,Aldo Motors,Prata Shadow,Vermelho,2019
+10/2/2019,Rolls Royce,São Paulo,181250,1725,654,Wheels'R'Us,Camargue,Púrpura,2019
+11/2/2019,Rolls Royce,São Paulo,181250,1725,987,Cut'n'Shut,Prata Seraph,Preto,2019
+2/2/2019,Aston Martin,São Paulo,181250,475,987,Cut'n'Shut,DB9,Púrpura,2019
+4/2/2019,Aston Martin,São Paulo,181250,50,852,Bright Orange,DB9,Preto,2019
+6/2/2019,Rolls Royce,Rio de Janeiro,181250,1650,321,Ambassador Cars,Camargue,Vermelho,2019
+10/2/2019,Rolls Royce,Rio de Janeiro,181250,1650,654,Sporty Types Corp,Camargue,Púrpura,2019
+11/2/2019,Rolls Royce,Rio de Janeiro,181250,1650,987,BritWheels,Camargue,Preto,2019
+2/2/2019,Aston Martin,Rio de Janeiro,181250,400,987,BritWheels,DB9,Púrpura,2019
+4/2/2019,Aston Martin,Rio de Janeiro,181250,50,852,Style ‘N Ride,DB9,Preto,2019
+7/4/2016,Aston Martin,Minas Gerais,125000,1000,550,Les Arnaqueurs,DB7,Vermelho,2016
+5/2/2017,Rolls Royce,São Paulo,178500,1750,321,Honest John,Prata Shadow,Vermelho,2017
+9/2/2017,Rolls Royce,São Paulo,178500,450,654,Bright Orange,Camargue,Púrpura,2017
+10/2/2017,Rolls Royce,São Paulo,178500,1750,987,Wheels'R'Us,Prata Seraph,Vermelho,2017
+1/2/2017,Aston Martin,São Paulo,178500,500,987,Wheels'R'Us,DB9,Púrpura,2017
+3/2/2017,Aston Martin,São Paulo,178500,500,852,Cut'n'Shut,DB9,Preto,2017
+3/2/2017,Aston Martin,São Paulo,178500,500,852,Cut'n'Shut,DB9,Preto,2017
+8/4/2018,Aston Martin,São Paulo,132750,975,750,Aldo Motors,DB9,Azul,2018
+8/4/2018,Aston Martin,Rio de Janeiro,132750,900,750,Ambassador Cars,DB9,Azul,2018
+3/2/2019,Rolls Royce,São Paulo,181250,965,654,Cut'n'Shut,Wraith,Prata,2019
+1/2/2019,Rolls Royce,São Paulo,181250,475,654,Wheels'R'Us,Phantom,Verde,2019
+7/2/2019,Aston Martin,São Paulo,181250,425,654,Aldo Motors,Vanquish,Prata,2019
+11/2/2019,Aston Martin,São Paulo,181250,1725,325,Wheels'R'Us,Vanquish,Vermelho,2019
+3/2/2019,Rolls Royce,Rio de Janeiro,181250,890,654,BritWheels,Camargue,Prata,2019
+1/2/2019,Rolls Royce,Rio de Janeiro,181250,400,654,Sporty Types Corp,Camargue,Verde,2019
+7/2/2019,Aston Martin,Rio de Janeiro,181250,350,654,Style ‘N Ride,DB9,Prata,2019
+11/2/2019,Aston Martin,Rio de Janeiro,181250,1650,325,Sporty Types Corp,DB9,Vermelho,2019
+8/4/2016,Aston Martin,São Paulo,130000,1000,750,Aldo Motors,DB9,Azul,2016
+2/2/2017,Rolls Royce,São Paulo,178500,1750,654,Wheels'R'Us,Wraith,Prata,2017
+12/2/2017,Rolls Royce,São Paulo,178500,1750,654,Wheels'R'Us,Phantom,Verde,2017
+6/2/2017,Aston Martin,São Paulo,178500,450,654,Honest John,Vanquish,Prata,2017
+10/2/2017,Aston Martin,São Paulo,178500,450,325,Bright Orange,Vanquish,Vermelho,2017
